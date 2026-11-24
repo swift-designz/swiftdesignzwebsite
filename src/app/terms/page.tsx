@@ -20,7 +20,7 @@ export default function TermsPage() {
           <div className="section-divider mb-10" />
 
           <div className="glass p-6 md:p-8 lg:p-12 rounded-2xl space-y-6 md:space-y-8 text-sm text-gray-400 leading-relaxed">
-            <p className="text-xs text-gray-600">Last updated: May 2026</p>
+            <p className="text-xs text-gray-600">Last updated: 24 November 2026</p>
 
             <div>
               <h2 className="text-lg font-semibold text-white mb-3">1. Agreement</h2>
@@ -110,13 +110,38 @@ export default function TermsPage() {
             </div>
 
             <div>
-              <h2 className="text-lg font-semibold text-white mb-3">10. Contact</h2>
+              <h2 className="text-lg font-semibold text-white mb-3">10. HireMeBuddy</h2>
+              <p>
+                Swift Designz Investments CC also operates HireMeBuddy™, a Namibian app that connects
+                clients with ID-checked local service providers. HireMeBuddy has its own{" "}
+                <a href="https://hiremebuddy.swiftdesignz.co.za/terms.html" className="text-[var(--swift-teal)] hover:underline">
+                  Terms of Use
+                </a>,{" "}
+                <a href="https://hiremebuddy.swiftdesignz.co.za/privacy-policy.html" className="text-[var(--swift-teal)] hover:underline">
+                  Privacy Policy
+                </a>{" "}
+                and{" "}
+                <a href="https://hiremebuddy.swiftdesignz.co.za/payments-and-refunds.html" className="text-[var(--swift-teal)] hover:underline">
+                  Payments and Refunds policy
+                </a>, which apply to its use in place of these terms. The only payment HireMeBuddy takes is a
+                reservation fee for each booking request, processed by DPO Pay in Namibian dollars (NAD);
+                jobs are paid by clients directly to providers.
+              </p>
+            </div>
+
+            <div>
+              <h2 className="text-lg font-semibold text-white mb-3">11. Contact</h2>
               <p>
                 For questions regarding these terms, contact us at{" "}
                 <a href="mailto:info@swiftdesignz.co.za" className="text-[var(--swift-teal)] hover:underline">
                   info@swiftdesignz.co.za
-                </a>.
+                </a>{" "}
+                or +264 81 853 6789.
               </p>
+              <ul className="list-disc list-inside space-y-2 ml-4 mt-3">
+                <li>Physical address: Erf 55 Kenneth McArthur Street, Auas Blick, Windhoek, Namibia</li>
+                <li>Postal address: P.O. Box 4655, Rehoboth, Namibia</li>
+              </ul>
             </div>
           </div>
         </motion.div>
